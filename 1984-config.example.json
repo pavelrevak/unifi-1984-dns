@@ -1,0 +1,12 @@
+{
+    "interval_minutes": 10,
+    "accounts": [
+        {
+            "api_key": "your-1984hosting-api-key",
+            "domains": [
+                "my-domain.net",
+                "another-domain.com"
+            ]
+        }
+    ]
+}
